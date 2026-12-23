@@ -7,7 +7,8 @@
 ## 🧑‍💻 Technologies & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,python,ts,react,html,css,docker,git,redis,ai" alt="My Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,python,ts,react" alt="My Tech Stack 01" /> <br>
+  <img src="https://skillicons.dev/icons?i=html,css,docker,git,redis,ai" alt="My Tech Stack" />
 </p>
   
   ## 📨 You can contact me on:

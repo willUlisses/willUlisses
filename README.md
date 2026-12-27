@@ -2,7 +2,7 @@
 
 - 👨‍🎓 i'm a 20 year old student from Brazil studying Information Systems.
 - 🚀 My goal is to get in Backend Development area.
-- 👨‍💻 I'm chasing for my first oportunity to work with backend development!
+- 👨‍💻 Currently studying system design and trying to become a Software Architect
 
 ## 🧑‍💻 Technologies & Tools
 
